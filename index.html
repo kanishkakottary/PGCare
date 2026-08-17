@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PGCare - Complaint Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>PGCare</h1>
+        <p>Apartment/PG Complaint Management System</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Register Complaint</a>
+        <a href="#">My Complaints</a>
+    </nav>
+    <main>
+        <section>
+            <h2> Register Complaint</h2>
+            <form id="complaintForm">
+                <label for="residentName">Resident Name:</label>
+                <input type="text" id="residentName" name="residentName">
+                <label for="roomNumber">Room/Flat Number:</label>
+                <input type="text" id="roomNumber" name="roomNumber">
+                <label for="contact">Contact Number:</label>
+                <input type="tel" id="contact" name="contact">
+                <label for="category">Complaint Category:</label>
+                <select id="category" name="category">
+                    <option value="">Select a category:</option>
+                    <option value="Electricity">Electricity</option>
+                    <option value="Plumbing">Plumbing</option>
+                    <option value="Water Supply">Water Supply</option>
+                    <option value="Internet">Internet</option>
+                    <option value="Housekeeping">Housekeeping</option>
+                    <option value="Maintenance">Maintenance</option>
+                </select>
+                <label for="description">Description:</label>
+                <textarea id="description" name="description" rows="5"></textarea>
+
+                <label for="date">Complaint Date:</label>
+                <input type="date" id="date" name="date">
+
+                <label for="priority">Priority:</label>
+                <select id="priority" name="priority">
+                    <option value="">Select priority</option>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+
+                <button type="submit">Submit Complaint</button>
+            </form>
+        </section>
+        <section>
+            <h2>My Complaints</h2>
+
+            <label for="searchComplaint">Search Complaints:</label>
+            <input type="text" id="searchComplaint" placeholder="Search by category or description">
+
+            <div id="complaintList">
+                <p>No complaints submitted yet.</p>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
